@@ -6,4 +6,4 @@ Ya teniendo claro como instanciar los metodos del COM+ desde java se procedio a 
 
 La publicacion del proyecto se hacer mediente el Bus empresarial de [MULE](https://docs.mulesoft.com/release-notes/mule-runtime/mule-esb-3.7.0-release-notes) Version 3.7
 
-Acontinuacion veras informacion del desarrollo del proyecto
+A continuación veras informacion del desarrollo del proyecto
